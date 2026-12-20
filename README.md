@@ -1,5 +1,7 @@
 <div align = "center">
 
+![](https://komarev.com/ghpvc/?username=e-mailmyheart&label=barcelona&style=flat-square&color=004D98) ![](https://komarev.com/ghpvc/?username=e-mailmyheart&label=polska&style=flat-square&color=A50044) 
+
 <sup>*lies , are blessings in disguise !*<sup>
   
 <img width="735" height="490" alt="f1f362d2ab56bcd11884cf64ab4afc59" src="https://github.com/user-attachments/assets/5537a130-03ed-438f-903f-f2f0eefa796c" />
